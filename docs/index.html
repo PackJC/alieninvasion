@@ -23,7 +23,7 @@
   <!-- Bump ?v= whenever styles.css or app.js changes: GitHub Pages lets browsers cache them for
        10 minutes, and fresh HTML paired with a stale stylesheet breaks the layout -->
   <link rel="stylesheet" href="styles.css?v=20261027a">
-  <link rel="stylesheet" href="gebs.css?v=20261230e">
+  <link rel="stylesheet" href="gebs.css?v=20261230g">
   <script src="app.js?v=20261104a" defer></script>
 </head>
 <body>
@@ -38,7 +38,7 @@
       <nav class="nav-links" id="nav-links" aria-label="Sections">
         <a href="#encounter">Encounter</a>
         <a href="#arsenal">Arsenal</a>
-        <a href="#install">Setup</a>
+        <a href="#install">Server setup</a>
         <a href="#config">Config</a>
         <a href="#classnames">Classnames</a>
         <a href="#faq">FAQ</a>
@@ -108,10 +108,6 @@
           <article class="tile reveal"><h3>Server-tunable</h3><p>Every number, from alien counts and loot odds to the gas zone, zap range and damage bonuses, lives in <code>$profile:Gebs/alieninvasion.json</code>.</p></article>
           <article class="tile reveal"><h3>Economy files generated</h3><p>The server writes ready-made types, events, crash positions and loot points into <code>$profile:Gebs/mpmissions/</code> on first start.</p></article>
         </div>
-        <aside class="callout reveal">
-          <div><p class="eyebrow">No dependency chain</p><h3>Built to stand alone.</h3><p>The mod declares no third-party runtime requirement. Load it on the server and every connecting client.</p></div>
-          <a class="link-arrow" href="https://github.com/PackJC/alieninvasion">Browse the source</a>
-        </aside>
       </div>
     </section>
 
@@ -458,7 +454,7 @@
 
     <section class="band soft" id="faq">
       <div class="wrap narrow">
-        <header class="head reveal"><p class="eyebrow">Troubleshooting</p><h2>Questions.</h2></header>
+        <header class="head reveal"><p class="eyebrow">Help</p><h2>Questions.</h2></header>
         <div class="faq reveal">
           <details><summary>Does the mod replace vanilla helicopter crashes?</summary><p>No. Alien Invasion adds its own separate event that <em>behaves like</em> a heli crash (same dynamic-event system, same setup files) but with its own UFO wreck class and sound set. Vanilla crash events keep running untouched.</p></details>
           <details><summary>Where do the aliens come from? Do I configure their spawns?</summary><p>The wreck spawns them itself. Once a player comes within 300&nbsp;m (<code>CrashAliensSpawnDistance</code>), the wreck places 10–15 aliens at random positions 5–25&nbsp;m around it, and removes any survivors when it despawns. Do not add infected events, zombie territories or any alien spawn configuration: that would only create duplicates.</p></details>
@@ -468,8 +464,8 @@
           <details><summary>How do I fly the saucer?</summary><p>Place <code>geb_UFO</code> with an admin tool: nothing spawns it. Stand beside it and look at any part of it to open the canopy (F), and with it open to climb in; close it by looking at the canopy itself, or from the seat. Hold the start action to power up, and fly with W/S (forward, back), A/D (turn), Q/E (slide), Space/C (up, down), Shift (boost) and G (legs). Rebind them under Settings &gt; Controls &gt; Alien Invasion UFO. Land and click to power down; get out in mid-air and it switches off and falls.</p></details>
           <details><summary>How do I recharge plasma cartridges?</summary><p>Combine a cartridge with a charged 9V battery (drag one onto the other, or hold one and use the action on the other). A full battery refills a whole cartridge; a partial one adds as many cells as its charge covers.</p></details>
           <details><summary>Does every player need the mod?</summary><p>Yes. It contains custom models, textures, sounds, particles, scripts and localization, so it must run on the server and all clients.</p></details>
-          <details><summary>Does Alien Invasion require Community Framework?</summary><p>No third-party mod is declared as a runtime dependency in the source.</p></details>
-          <details><summary>Where are the mission XML files?</summary><p>The server writes them on first start into <code>$profile:Gebs/mpmissions/</code> (see <a href="#install">Setup</a>). The mod never edits your mission folder itself: you copy the files in, so your own balance stays yours.</p></details>
+          <details><summary>Does Alien Invasion require Community Framework?</summary><p>No, it needs no other mod. Load it on the server and every connecting client.</p></details>
+          <details><summary>Where are the mission XML files?</summary><p>The server writes them on first start into <code>$profile:Gebs/mpmissions/</code> (see <a href="#install">Server setup</a>). The mod never edits your mission folder itself: you copy the files in, so your own balance stays yours.</p></details>
           <details><summary>I changed alieninvasion.json and nothing happened.</summary><p>The file is read when the server starts, so restart after editing. If the server log shows <code>[AlienInvasion] alieninvasion.json failed to load</code>, the JSON has a syntax error (often a missing comma); the server runs on defaults until it's fixed, and your file is left untouched.</p></details>
           <details><summary>Can I include this in a server pack?</summary><p>No. Subscribe to the authorized Workshop release and use a Steam Collection for your server's mod list.</p></details>
         </div>

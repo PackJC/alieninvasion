@@ -1,5 +1,5 @@
 /* Alien Invasion: project site, in the Geb's family look (Animals, Plants, Mushrooms, Gebsfish). Light by default,
-   dark when the system is; the hero, the encounter and the callout stay dark either way, with the mod's neon green. */
+   dark when the system is; the hero and the encounter stay dark either way, with the mod's neon green. */
 
 :root {
   --bg: #fbfbfd;
@@ -54,8 +54,8 @@
   }
 }
 
-/* Always dark: the hero, the encounter band and the callout */
-.hero, .band.dark, .callout {
+/* Always dark: the hero and the encounter band */
+.hero, .band.dark {
   --bg: #000000; --surface: #161617; --soft: #1d1d1f; --tile: #1d1d1f; --text: #f5f5f7; --muted: #a1a1a6;
   --faint: #86868b; --line: #424245; --hair: rgba(255, 255, 255, .1); --link: #2997ff;
   --accent: #4ff08a; --accent-hover: #7dffa8; --accent-text: #00160b; --accent-wash: rgba(79, 240, 138, .1);
@@ -201,23 +201,6 @@ b { font-weight: 600; }
 .sub { margin: 20px auto 0; color: var(--muted); font-size: clamp(19px, 2.2vw, 23px); line-height: 1.38; letter-spacing: -.012em; }
 .sub b { color: var(--text); }
 
-/* --- Overview tiles and the callout ---------------------------------------------------------------- */
-
-.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 22px; }
-.tile { padding: 30px 28px 32px; border-radius: 26px; background: var(--tile); }
-.tile::before { content: ""; display: block; width: 28px; height: 4px; margin-bottom: 20px; border-radius: 2px;
-  background: var(--accent); }
-.tile h3 { margin: 0 0 8px; font-size: 21px; font-weight: 600; letter-spacing: -.02em; line-height: 1.2; }
-.tile p { margin: 0; color: var(--muted); font-size: 16px; }
-
-.callout { display: flex; align-items: center; justify-content: space-between; gap: 28px; margin-top: 22px;
-  padding: 36px 40px; border-radius: 26px;
-  background: radial-gradient(80% 140% at 100% 100%, rgba(79, 240, 138, .16), transparent 60%), #000; }
-.callout .eyebrow { font-size: 15px; }
-.callout h3 { margin: 0; font-size: 28px; font-weight: 700; letter-spacing: -.03em; }
-.callout p:last-child { margin: 8px 0 0; color: var(--muted); max-width: 560px; }
-.callout .link-arrow { flex: none; }
-
 /* --- Encounter ------------------------------------------------------------------------------------- */
 
 .timeline { list-style: none; margin: 0 auto; padding: 0; max-width: 860px; }
@@ -230,7 +213,7 @@ b { font-weight: 600; }
 
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 64px; }
 .panel { overflow: hidden; padding: 30px 32px 34px; border-radius: 26px; background: var(--tile); }
-.band.soft .panel { background: var(--surface); box-shadow: var(--shadow); }
+.band.soft .panel { background: var(--surface); }
 .panel .pic { margin: -30px -32px 26px; padding: 22px 32px; aspect-ratio: 2 / 1; display: grid; place-items: center;
   background: radial-gradient(90% 90% at 50% 60%, rgba(79, 240, 138, .12), transparent 70%); }
 .panel .pic img { max-height: 100%; width: auto; object-fit: contain; }
@@ -338,7 +321,6 @@ b { font-weight: 600; }
 .table tr:last-child td { border-bottom: 0; }
 .table td:last-child { color: var(--muted); }
 .table td code { white-space: nowrap; }
-.band.soft .table { box-shadow: var(--shadow); border: 0; }
 
 .tools { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; margin-bottom: 36px; }
 .search { position: relative; display: inline-flex; align-items: center; }
@@ -460,7 +442,6 @@ b { font-weight: 600; }
   .split { gap: 28px; }
   .panel.wreck { padding: 26px 24px 30px; }
   .wreck .pic { margin: -26px -24px 24px; padding: 20px 20px 4px; }
-  .callout { flex-direction: column; align-items: flex-start; }
 }
 @media (max-width: 720px) {
   :root { --gutter: 16px; }
@@ -477,8 +458,6 @@ b { font-weight: 600; }
   .band { padding: 84px 0; }
   .head { margin-bottom: 32px; }
   .head.small { margin-top: 96px; }
-  .tile { padding: 24px 22px 26px; }
-  .callout { padding: 28px 24px; }
   .grid.items { grid-template-columns: 1fr; }
   .card { border-radius: 22px; }
   .timeline li, .release { grid-template-columns: minmax(0, 1fr); gap: 6px; }
