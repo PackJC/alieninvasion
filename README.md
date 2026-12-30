@@ -1,9 +1,6 @@
 <h1 align="center">
   <br>
-  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2840597308"><img src=".github/logo.png" alt="Alien Invasion — a crashed UFO and alien encounter" width="900"></a>
-  <br>
-  <a href="https://discord.gg/G8uSGZ8yyf"><img src="https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord"></a>
-  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2840597308"><img src="https://img.shields.io/badge/Like_%26_Favorite-Steam_Workshop-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Like and favorite Alien Invasion on Steam Workshop"></a>
+  <a href="https://packjc.github.io/alieninvasion/"><img src=".github/logo.png" alt="Alien Invasion" width="500"></a>
   <br>
 </h1>
 
@@ -14,19 +11,21 @@
   <img alt="DayZ Version" src="https://img.shields.io/badge/DayZ-v1.30-teal?style=for-the-badge">
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2840597308"><img alt="Workshop Subscribers" src="https://img.shields.io/steam/subscriptions/2840597308?style=for-the-badge&color=purple&label=Workshop%20Subs"></a>
   <a href="https://packjc.github.io/alieninvasion/"><img alt="Website" src="https://img.shields.io/badge/Website-Field%20Manual-75ff9b?style=for-the-badge"></a>
+  <a href="https://discord.gg/G8uSGZ8yyf"><img alt="Join the Discord" src="https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
 </p>
 
 <p align="center">
   <a href="https://packjc.github.io/alieninvasion/">Website</a> •
-  <a href="#information">Information</a> •
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2840597308">Steam Workshop</a> •
   <a href="#key-features">Key Features</a> •
+  <a href="#the-encounter">The Encounter</a> •
   <a href="#content">Content</a> •
-  <a href="#server-setup">Server Setup</a> •
+  <a href="#installation">Installation</a> •
   <a href="#configuration">Configuration</a> •
   <a href="#classnames">Classnames</a> •
   <a href="CHANGELOG.md">Changelog</a> •
   <a href="#credits">Credits</a> •
-  <a href="#license">License</a>
+  <a href="#license">License &amp; Terms</a>
 </p>
 
 ## Information
@@ -35,22 +34,26 @@ Alien Invasion brings a pulpy science-fiction encounter to DayZ. UFOs come down 
 
 The mod includes custom models, textures, sounds, particles, localized item names, and Enforce Script behavior. It is designed for both the server and every connecting client.
 
+## Requirements
+
+* DayZ 1.30. No other mods are needed: load Alien Invasion on both the server and every client.
+
 ## Key Features
 
-- A custom UFO crash site with green light, fire, a smoke column, crackling electrical sparks, mist, wreck particles, distant crash audio, and an 8 m **toxic gas zone** (NBC gear protects).
-- **Crash salvage:** a 35% chance of a Montauk Rifle with a cartridge, plus up to two spare cartridges and up to two plasma grenades.
-- Hostile **Little Green Men** with their own voices and footsteps, and green blood, and animations of their own: a dead-still stare, a crouched stalk on their toes, claw slashes, a finger stab and a lunging grab, a flicker when they're shot, and deaths that clutch the head. Infected melee up close, a **psychic zap** from 4–80 m in line of sight that you see as a green beam from the alien's head, and a green burst and scream when they die.
-- Aliens appear when a player comes within 300 m, so unvisited crash sites cost the server nothing.
-- **Montauk Rifle**, a semi-automatic plasma weapon whose bolts deal double damage to aliens (other firearms deal 75%). Its cartridges come in green, blue, lime and violet, and each colour has its own muzzle effect and light: green and lime fire a plasma ball you can watch fly, blue fires rings like a ray gun, and violet shoots forked lightning. It has a skeleton stock with a cheek rest and a rubber pad, a shaped pistol grip and trigger guard, hooded iron sights with a glowing front dot, an animated read-out on the back, purple fluid swirling in its vent tubes, lime fluid flowing behind its glass windows, and electric arcs on the muzzle when it runs hot.
-- **Montauk Cartridge**, a 15-round plasma magazine that can't be unloaded — recharge it with a 9V battery.
-- **Plasma Grenade:** an alien sticky grenade that clings to whatever it hits (players, infected, animals, vehicles) and bursts 3 s after leaving your hand in a blue plasma blast.
-- **Flying Saucer** for admins to place (`geb_UFO`): a one-seat UFO you can fly, with an opening glass canopy, folding landing legs, its own rebindable keys, sounds and HUD. It falls out of the sky if nobody is at the controls.
-- **Tin Foil Hat:** aliens can't track the wearer beyond 3 m and can't zap them.
-- **Area 51 Steak** and **Roswell Hide** from skinning aliens. Cooked steak gives 90 s of green night vision; bad meat gives food poisoning.
-- **Roswell Hide crafting:** tan the hide into green **Roswell Leather**, then sew a **Roswell Leather Backpack**, or make a **Roswell Hide Courier Bag** and **Roswell Hide Backpack**.
-- **Specimen Tank** prop for admins and map makers: a sleeping alien floating in glowing green fluid, with rising bubbles, drifting motes, a green light and a low hum (`geb_AlienTank`).
-- Every number is tunable in `$profile:Gebs/alieninvasion.json`, and the server generates its own economy files.
-- Complete string-table support for English, Czech, German, Russian, Polish, Hungarian, Italian, Spanish, French, Traditional and Simplified Chinese, Japanese, and Portuguese.
+* A custom UFO crash site with green light, fire, a smoke column, crackling electrical sparks, mist, wreck particles, distant crash audio, and an 8 m **toxic gas zone** (NBC gear protects).
+* **Crash salvage:** a 35% chance of a Montauk Rifle with a cartridge, plus up to two spare cartridges and up to two plasma grenades.
+* Hostile **Little Green Men** with their own voices and footsteps, and green blood, and animations of their own: a dead-still stare, a crouched stalk on their toes, claw slashes, a finger stab and a lunging grab, a flicker when they're shot, and deaths that clutch the head. Infected melee up close, a **psychic zap** from 4–80 m in line of sight that you see as a green beam from the alien's head, and a green burst and scream when they die.
+* Aliens appear when a player comes within 300 m, so unvisited crash sites cost the server nothing.
+* **Montauk Rifle**, a semi-automatic plasma weapon whose bolts deal double damage to aliens (other firearms deal 75%). Its cartridges come in green, blue, lime and violet, and each colour has its own muzzle effect and light: green and lime fire a plasma ball you can watch fly, blue fires rings like a ray gun, and violet shoots forked lightning. It has a skeleton stock with a cheek rest and a rubber pad, a shaped pistol grip and trigger guard, hooded iron sights with a glowing front dot, an animated read-out on the back, purple fluid swirling in its vent tubes, lime fluid flowing behind its glass windows, and electric arcs on the muzzle when it runs hot.
+* **Montauk Cartridge**, a 15-round plasma magazine that can't be unloaded — recharge it with a 9V battery.
+* **Plasma Grenade:** an alien sticky grenade that clings to whatever it hits (players, infected, animals, vehicles) and bursts 3 s after leaving your hand in a blue plasma blast.
+* **Flying Saucer** for admins to place (`geb_UFO`): a one-seat UFO you can fly, with an opening glass canopy, folding landing legs, its own rebindable keys, sounds and HUD. It falls out of the sky if nobody is at the controls.
+* **Tin Foil Hat:** aliens can't track the wearer beyond 3 m and can't zap them.
+* **Area 51 Steak** and **Roswell Hide** from skinning aliens. Cooked steak gives 90 s of green night vision; bad meat gives food poisoning.
+* **Roswell Hide crafting:** tan the hide into green **Roswell Leather**, then sew a **Roswell Leather Backpack**, or make a **Roswell Hide Courier Bag** and **Roswell Hide Backpack**.
+* **Specimen Tank** prop for admins and map makers: a sleeping alien floating in glowing green fluid, with rising bubbles, drifting motes, a green light and a low hum (`geb_AlienTank`).
+* Every number is tunable in `$profile:Gebs/alieninvasion.json`, and the server generates its own economy files.
+* **Supported languages**: English, Czech, German, Russian, Polish, Hungarian, Italian, Spanish, French, Chinese (Traditional and Simplified), Japanese and Portuguese. If you're a native speaker and spot a bad translation, please tell us in the [Discord](https://discord.gg/G8uSGZ8yyf).
 
 ## The Encounter
 
@@ -113,17 +116,13 @@ A six-metre black saucer trimmed in lime light, with a glass dome over a one-sea
 
 A lightweight hat that really does keep the aliens out of your head: they can't track an intact foil hat's wearer beyond 3 m, so they can't zap them either.
 
-## Requirements
+## Installation
 
-- DayZ
-- The mod must be loaded on both the server and client.
-- No third-party mod is declared as a runtime dependency.
-- **[Subscribe on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2840597308)** to receive the published mod and updates.
-
-## Server Setup
-
-1. Install the mod folder and key on the server, and add it to the server and client launch parameters.
-2. Start the server once. The mod writes `alieninvasion.json` and six economy files into `$profile:Gebs/` (next to Gebsfish's, if you run it):
+1. Subscribe to Alien Invasion on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2840597308).
+2. Install the published `@alieninvasion` folder beside the DayZ server executable.
+3. Copy the included `.bikey` into the server's `keys` folder.
+4. Add `-mod=@alieninvasion` to the server launch parameters. Every connecting player must load the same Workshop mod.
+5. Start the server once. The mod writes `alieninvasion.json` and six economy files into `$profile:Gebs/` (next to Gebsfish's, if you run it):
    ```text
    <profile>/Gebs/
    |-- alieninvasion.json
@@ -135,9 +134,9 @@ A lightweight hat that really does keep the aliens out of your head: they can't 
        |-- alieninvasion-cfgeventspawns.xml
        `-- alieninvasion-mapgroupproto.xml
    ```
-3. Copy the types, spawnable types, and events files into `mpmissions/<mission>/alieninvasion/` and paste the `<ce folder="alieninvasion">` block into the mission's `cfgeconomycore.xml`.
-4. Merge the `StaticAlienCrash` positions into `cfgeventspawns.xml` (79 hand-picked sites on Chernarus; other maps reuse their heli-crash positions) and the wreck's loot group into `mapgroupproto.xml`.
-5. Restart. Don't add the old `InfectedAlien` secondary event — each wreck spawns its own aliens.
+6. Copy the types, spawnable types, and events files into `mpmissions/<mission>/alieninvasion/` and paste the `<ce folder="alieninvasion">` block into the mission's `cfgeconomycore.xml`.
+7. Merge the `StaticAlienCrash` positions into `cfgeventspawns.xml` (79 hand-picked sites on Chernarus; other maps reuse their heli-crash positions) and the wreck's loot group into `mapgroupproto.xml`.
+8. Restart. Don't add the old `InfectedAlien` secondary event — each wreck spawns its own aliens.
 
 The generated files are only rewritten when the mod version changes, and the mod never edits your mission folder itself. Step-by-step instructions with copy buttons are on the [website](https://packjc.github.io/alieninvasion/#install); a plain-text version is in [`docs/server-guide.txt`](docs/server-guide.txt).
 
@@ -205,30 +204,33 @@ alieninvasion/
     `-- 5_mission/      # Server startup (loads the config, writes the Gebs files) and the saucer's HUD
 ```
 
-## The Geb's family
+## The Geb's Family
 
 Every mod by Geb stands on its own, so a server can run the ones it wants:
 
 * [Gebsfish](https://github.com/PackJC/gebsfish) ([wiki](https://packjc.github.io/gebsfish/)): the fishing overhaul, with 94 catchable species, rods, lures, coolers, the jon boat and more
-* [Geb's Animals](https://github.com/PackJC/gebsanimals) ([website](https://packjc.github.io/gebsanimals/)): 15 wildlife species
-* [Geb's Plants](https://github.com/PackJC/gebsplants) ([website](https://packjc.github.io/gebsplants/)): 30 garden crops including wild ginseng
+* [Geb's Animals](https://github.com/PackJC/gebsanimals) ([website](https://packjc.github.io/gebsanimals/)): 30 wildlife species
+* [Geb's Plants](https://github.com/PackJC/gebsplants) ([website](https://packjc.github.io/gebsplants/)): 85 garden crops including wild ginseng and berries
 * [Geb's Mushrooms](https://github.com/PackJC/gebsmushrooms) ([website](https://packjc.github.io/gebsmushrooms/)): 69 edible, poisonous and psychedelic fungi
 * [Alien Invasion](https://github.com/PackJC/alieninvasion) ([website](https://packjc.github.io/alieninvasion/)) (this mod): UFO crash sites, Little Green Men and the Montauk plasma rifle
-* [Thanksgiving](https://steamcommunity.com/sharedfiles/filedetails/?id=2886269800) (Workshop): Pilgrim clothes, turkeys and a flintlock musket for the holiday
-* [Great Smoky Mountains](https://github.com/PackJC/greatsmokymountains) ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2812533524)): a 20 x 20 km map of the Smokies at real scale
+* [Geb's Aircraft](https://github.com/PackJC/gebsaircraft) ([website](https://packjc.github.io/gebsaircraft/)): flyable planes, the Super Cub and the Bf 109, on wheels or on floats
+* [Great Smoky Mountains](https://github.com/PackJC/greatsmokymountains) ([website](https://packjc.github.io/greatsmokymountains/)): a 20 x 20 km map of the Smokies at real scale
 
 ## Credits
 
-- Geb — creator and author
-- The DayZ Modding Community
+- Geb, creator and author
+- The DayZ community for reporting bugs and inspiration throughout the life of the mod
 
-Contributions and bug reports are welcome through this repository's issues and pull requests.
+## Support
+
+If you like Alien Invasion and think it has improved your server in any way, consider contributing! We are always looking for help with ideas, new models, and any monetary support that can help improve the mod. Open a ticket in the [Discord](https://discord.gg/G8uSGZ8yyf) to discuss how you can contribute, or report a bug on [GitHub](https://github.com/PackJC/alieninvasion/issues).
 
 ## License
 
 [Attribution-NonCommercial-NoDerivatives 4.0 International](https://github.com/PackJC/alieninvasion/blob/master/LICENSE)
 
 ## Usage & Terms
+
 This item is NOT authorized (strictly forbidden) for any of these conditions:
 - posting on Steam, except under the Steam account Cole.
 - hosting on any download server other than Alien Invasion current workshop download.
@@ -237,6 +239,17 @@ This item is NOT authorized (strictly forbidden) for any of these conditions:
 - to create derivative works.
 
 ## PERMISSION IS NOT GRANTED FOR THIS MOD TO BE INCLUDED IN A "SERVER PACK" or "MOD PACK" DO NOT EVEN ASK TO REPACK. NO. NOT ALLOWED.
+
 Use a Collection if you want to include this mod on your server for your users.
+
+## Monetization
+
+You are hereby given monetization approval under the conditions that you follow the DayZ Server Monetization agreement and have obtained permission from Bohemia. Read more here: https://www.bohemia.net/monetization
+
+## Donations
+
+We accept donations at https://www.paypal.com/paypalme/packjc. Every dollar counts and we greatly appreciate any contributions!
+
+### Copyright © Smoky Mountain Software 2022-2026
 
 DayZ and Bohemia Interactive are trademarks or registered trademarks of Bohemia Interactive. This community project is not affiliated with or endorsed by Bohemia Interactive.
